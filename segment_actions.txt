@@ -1,0 +1,12 @@
+This project performs time series forecasting on sales data.
+
+Steps:
+- Loaded dataset and converted date column
+- Visualized sales trends
+- Split data into training and testing
+- Applied Exponential Smoothing model
+- Forecasted future sales
+- Evaluated using MAE
+
+Conclusion:
+Forecasting helps businesses predict future demand and plan accordingly.
